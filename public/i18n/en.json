@@ -2,7 +2,11 @@
   "HOME": "Home",
   "PROJECTS": "Projects",
   "ABOUT": "About",
+  "EXPERIENCE_LINK": "Experience",
   "SKILLS": "Skills",
+  "Education": "Education",
+  "POSITION": "Position",
+  "VOLUNTEER": "Volunteer & Activities",
   "FOOTER": "All rights reserved",
   "VIEW_PROJECT": "View Project",
   "RAMA_AL_MOMANI": "Rama Al-Momani",
@@ -10,20 +14,30 @@
   "CONTACT": "Contact",
   "DOWNLOAD_CV": "Download CV",
   "WELCOME": "Welcome to my portfolio",
-  "DESCRIPTION": "I am a passionate web developer and UI designer, building great digital experiences.",
-  "DESCRIPTION_MORE_DETAILS": "Full-stack developer experienced with .NET C# for backend and Angular for frontend.",
+  "DESCRIPTION": "Junior Full-Stack Software Engineer building web applications with Angular and .NET (C#).",
+  "DESCRIPTION_MORE_DETAILS": "Passionate about writing maintainable code and delivering end-to-end software solutions using Clean Architecture, MVC patterns, and RESTful APIs.",
   "EXPERIENCE": {
     "TITLE": "Experience",
-    "CURNT_JOB": "Current job: Junior Web Developer at Dalil IT",
+    "CURNT_JOB": "Current job: Junior Software Engineer at Dalil Information Technology (March 2026 - Present)",
     "TRAINING_ASP_NET": "Training: ASP.NET Core Developer Trainee (May - Oct 2025), completed full-stack projects including School Management, Gym, and E-Commerce systems using C#, ASP.NET Core, SQL Server, MongoDB, and Angular",
     "VOLUNTEER_WORK": "Volunteer work: Delivered a two-hour university workshop titled 'Web Development 101' attended by over 30 students.",
-    "YU_EDU": "Education: Bachelor of Computer Science from Yarmouk University, Grade: Very Good (GPA 82.2)",
-    "HTUx_CERTIICATS": "Completed the full web development track on HTUx and received a completion certificate.",
-    "HTUx_AMBASSADOR": "HTUx Ambassador: Selected as an ambassador in 2025 to represent the platform at events.",
+    "YU_EDU": "Education: Bachelor of Computer Science from Yarmouk University (Sep 2021 - Jul 2025), Grade: Very Good (GPA 82.2)",
+    "HTUx_CERTIICATS": "Completed the full stack web development track on HTUx and received a completion certificate.",
+    "HTUx_AMBASSADOR": "HTUx Ambassador (2025 - Present): Organize support sessions and assist students with registration for the Nomu program, and help resolve technical issues on the HTUx platform.",
     "YU_REPRESENTATIVE": "Yarmouk University Representative & Organizer: Represented and organized the university's participation in the Career Expo 2025 Festival at HTU",
     "IEC_VOLUNTEER": "Independent Election Commission Volunteer (2024): Contributed to a door-to-door awareness campaign on voter participation, and assisted in guiding citizens at polling stations on election day",
     "HULT_PRIZE_AMBASSADOR": "Hult Prize Ambassador (2023): Promoted entrepreneurship through workshops and competition outreach at the university",
     "BOOK_AUTHOR": "Author of One-to-Many (since 2022): Self-published an educational book covering ERDs and SQL concepts, available in local bookstores and used by university students"
+  },
+  "WORK_EXPERIENCE": {
+    "TITLE": "Work Experience",
+    "DESCRIPTION": "My professional journey.",
+    "COMPANY": "Dalil Information Technology",
+    "ROLE": "Junior Software Engineer",
+    "PERIOD": "March 2026 - Present",
+    "BULLET_1": "Developing full-stack web applications using Angular and .NET (C#) across core projects: Prosal, ETA, Evias, and Assinatura.",
+    "BULLET_2": "Implementing Clean Architecture, MVC patterns, and RESTful APIs with SQL Server integration, participating in Agile feature development and code refactoring.",
+    "COMPANY_LINK": "https://dalil.tech/"
   },
   "DESCRIPTION_SECTION": {
     "TITLE": "About this site",
@@ -60,10 +74,9 @@
       "TITLE": "Happy Farm Desktop App",
       "DESCRIPTION": "Farm management system with user authentication, stock display, price management, and automated cost calculations",
       "TECHNOLOGIES_USED": "Technologies used: C#, MS Access",
-      "Team_Size": "Team size: 1 member",
+      "Team_Size": "Team size: 2 members",
       "ROLE": "Role: Full application developer",
       "LINK": "https://github.com/ramaalmomanii/UN-Project/tree/main/project"
-
     },
     "PROJECT_5": {
       "TITLE": "ASP.NET Core Web API Projects",
@@ -72,17 +85,16 @@
       "Team_Size": "Team size: Individual training",
       "ROLE": "Role: Full-stack developer",
       "LINK": "https://github.com/ramaalmomanii/API"
-
     }
   },
   "ABOUT_SECTION": {
     "TITLE": "About Me",
-    "DESCRIPTION": "I am a web developer experienced in building modern web applications using up-to-date technologies."
+    "DESCRIPTION": "Junior Full-Stack Software Engineer and Computer Science graduate with hands-on experience in Angular and .NET (C#)."
   },
   "SKILLS_SECTION": {
     "TITLE": "Skills",
-    "TECHNICAL": "Technical Skills: C#, ASP.NET Core, Web API, JavaScript, Node.js, HTML5, CSS3, Bootstrap, Angular, SQL Server, MongoDB, MS Access, Git & GitHub, Visual Studio, Arduino IDE, ERD Design",
-    "PERSONAL": "Personal Skills: Communication, Teamwork, Problem Solving, Attention to Detail, Adaptability, Continuous Learning"
+    "TECHNICAL": "Technical Skills: C#, TypeScript, JavaScript, .NET Core, ASP.NET MVC, Web API, SQL Server, MongoDB, Angular, Bootstrap, HTML5, CSS3, Node.js, Clean Architecture, RESTful APIs, OOP, ERD Design, Git & GitHub, Visual Studio, Postman, Swagger",
+    "PERSONAL": "Personal Skills: Problem Solving, Teamwork, Communication, Adaptability, Continuous Learning"
   },
   "CERTIFICATIONS_SECTION": {
     "TITLE": "Certifications",
@@ -91,15 +103,16 @@
     "CERT_2": "NVIDIA - Fundamentals of Deep Learning (2024)",
     "CERT_2_LINK": "https://learn.nvidia.com/certificates?id=MrveYIAhQwOpwBUAxIFx0w",
     "CERT_3": "Ana Usharek Program (Dec 2022)",
-    "HTUX_WALLET_TEXT": "HTUx Full Stack Track - 9 certificates",
-    "HTUX_WALLET_LINK": "https://www.credential.net/profile/ramaalmomani740415/wallet"
+    "HTUX_WALLET_TEXT": "Full Stack Web Development - HTUx (Dec 2024)",
+    "HTUX_WALLET_LINK": "https://www.credential.net/profile/ramaalmomani740415/wallet",
+    "HTUX_WEBSITE_LINK": "https://htux.org/"
   },
   "CONTACT_SECTION": {
     "TITLE": "Get in touch",
     "DESCRIPTION": "If you'd like to work together or have any questions, feel free to reach out.",
     "EMAIL": "ramakalmomani@gmail.com",
     "PHONE": "00962777038259",
-    "ADDRESS": "Jordan",
+    "ADDRESS": "Ajloun, Jordan",
     "SOCIAL_MEDIA": "Social media",
     "LINKEDIN": "https://www.linkedin.com/in/rama-al-momani-576102229",
     "GITHUB": "https://github.com/ramaalmomanii?tab=repositories",

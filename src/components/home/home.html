@@ -1,11 +1,22 @@
 <div class="home-container">
-  <img src="/cutme.png" [attr.alt]="'WELCOME' | translate" class="profile-pic" />
-  <h1>{{ 'WELCOME'| translate }}</h1>
-  <p class="subtitle">{{ 'DESCRIPTION' | translate }}</p>
-  <p class="details">{{ 'DESCRIPTION_MORE_DETAILS' | translate }}</p>
+  <div class="hero-content">
+    <div class="profile-pic-wrapper reveal">
+      <img src="/cutme.png" [attr.alt]="'WELCOME' | translate" class="profile-pic" />
+      <div class="profile-ring"></div>
+    </div>
+    <h1 class="reveal">{{ 'RAMA_AL_MOMANI' | translate }}</h1>
+    <div class="typed-wrapper reveal">
+      <span class="typed-text">{{ typedText }}</span>
+      <span class="cursor">|</span>
+    </div>
+    <p class="subtitle reveal">{{ 'DESCRIPTION' | translate }}</p>
+    <p class="details reveal">{{ 'DESCRIPTION_MORE_DETAILS' | translate }}</p>
 
-  <a class="cv-button" href="/Rama_ALMomani.CV.pdf" download target="_blank" rel="noopener">
-    <svg viewBox="0 0 24 24" class="icon"><path d="M5 20h14v-2H5v2zM12 2v12.6l4.3-4.3 1.4 1.4L12 18 6.3 12l1.4-1.4L12 14.6V2h0z" /></svg>
-    {{ 'DOWNLOAD_CV' | translate }}
-  </a>
+    <div class="hero-actions reveal">
+      <a class="cv-button" href="/Rama_ALMomani.CV.pdf" download target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" class="icon"><path d="M5 20h14v-2H5v2zM12 2v12.6l4.3-4.3 1.4 1.4L12 18 6.3 12l1.4-1.4L12 14.6V2h0z" /></svg>
+        {{ 'DOWNLOAD_CV' | translate }}
+      </a>
+    </div>
+  </div>
 </div>

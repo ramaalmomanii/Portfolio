@@ -1,0 +1,29 @@
+<div class="experience-container">
+  <h2 class="section-title reveal">{{ 'WORK_EXPERIENCE.TITLE' | translate }}</h2>
+  <p class="section-desc reveal">{{ 'WORK_EXPERIENCE.DESCRIPTION' | translate }}</p>
+
+  <div class="timeline">
+
+    <div class="timeline-item reveal">
+      <div class="timeline-dot">
+        <svg viewBox="0 0 24 24"><path d="M20 6h-4V4c0-1.1-.9-2-2-2h-4c-1.1 0-2 .9-2 2v2H4c-1.1 0-2 .9-2 2v11c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2zm-6 0h-4V4h4v2z"/></svg>
+      </div>
+
+      <div class="timeline-card">
+        <div class="timeline-card-header">
+          <h3>{{ 'WORK_EXPERIENCE.ROLE' | translate }}</h3>
+          <span class="period-badge">{{ 'WORK_EXPERIENCE.PERIOD' | translate }}</span>
+        </div>
+        <a class="company-link" [href]="'WORK_EXPERIENCE.COMPANY_LINK' | translate" target="_blank" rel="noopener">
+          {{ 'WORK_EXPERIENCE.COMPANY' | translate }}
+          <svg viewBox="0 0 24 24" class="icon"><path d="M14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7zM5 5h6V3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2v-6h-2v6H5V5z"/></svg>
+        </a>
+        <ul class="experience-bullets">
+          <li>{{ 'WORK_EXPERIENCE.BULLET_1' | translate }}</li>
+          <li>{{ 'WORK_EXPERIENCE.BULLET_2' | translate }}</li>
+        </ul>
+      </div>
+    </div>
+
+  </div>
+</div>

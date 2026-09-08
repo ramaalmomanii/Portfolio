@@ -1,51 +1,96 @@
 <div class="projects-container">
-  <h2>{{ 'PROJECTS_SECTION.TITLE' | translate }}</h2>
-  <p class="section-desc">{{ 'PROJECTS_SECTION.DESCRIPTION' | translate }}</p>
+  <h2 class="section-title reveal">{{ 'PROJECTS_SECTION.TITLE' | translate }}</h2>
+  <p class="section-desc reveal">{{ 'PROJECTS_SECTION.DESCRIPTION' | translate }}</p>
 
   <div class="projects-grid">
 
-    <div class="project-card">
-      <h3>{{ 'PROJECTS_SECTION.PROJECT_1.TITLE' | translate }}</h3>
+    <div class="project-card reveal">
+      <div class="project-header">
+        <div class="project-icon graduation">
+          <svg viewBox="0 0 24 24"><path d="M5 13.18v4L12 21l7-3.82v-4L12 17l-7-3.82zM12 3L1 9l11 6 9-4.91V17h2V9L12 3z"/></svg>
+        </div>
+        <h3>{{ 'PROJECTS_SECTION.PROJECT_1.TITLE' | translate }}</h3>
+      </div>
       <p>{{ 'PROJECTS_SECTION.PROJECT_1.DESCRIPTION' | translate }}</p>
-      <p class="tech">{{ 'PROJECTS_SECTION.PROJECT_1.TECHNOLOGIES_USED' | translate }}</p>
-      <p class="team">{{ 'PROJECTS_SECTION.PROJECT_1.Team_Size' | translate }}</p>
-      <p class="role">{{ 'PROJECTS_SECTION.PROJECT_1.ROLE' | translate }}</p>
+      <div class="project-meta">
+        <span class="team-badge">{{ 'PROJECTS_SECTION.PROJECT_1.Team_Size' | translate }}</span>
+        <span class="role-badge">{{ 'PROJECTS_SECTION.PROJECT_1.ROLE' | translate }}</span>
+      </div>
+      <div class="tech-tags">
+        <span>Python</span><span>React</span><span>MongoDB</span><span>C++</span><span>ESP8266</span><span>IoT</span>
+      </div>
       <a [href]="'PROJECTS_SECTION.PROJECT_1.LINK' | translate" target="_blank" rel="noopener">{{ 'VIEW_PROJECT' | translate }}</a>
     </div>
 
-    <div class="project-card">
-      <h3>{{ 'PROJECTS_SECTION.PROJECT_2.TITLE' | translate }}</h3>
+    <div class="project-card reveal">
+      <div class="project-header">
+        <div class="project-icon event">
+          <svg viewBox="0 0 24 24"><path d="M17 12h-5v5h5v-5zM16 1v2H8V1H6v2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2h-1V1h-2zm3 18H5V8h14v11z"/></svg>
+        </div>
+        <h3>{{ 'PROJECTS_SECTION.PROJECT_2.TITLE' | translate }}</h3>
+      </div>
       <p>{{ 'PROJECTS_SECTION.PROJECT_2.DESCRIPTION' | translate }}</p>
-      <p class="tech">{{ 'PROJECTS_SECTION.PROJECT_2.TECHNOLOGIES_USED' | translate }}</p>
-      <p class="team">{{ 'PROJECTS_SECTION.PROJECT_2.Team_Size' | translate }}</p>
-      <p class="role">{{ 'PROJECTS_SECTION.PROJECT_2.ROLE' | translate }}</p>
+      <div class="project-meta">
+        <span class="team-badge">{{ 'PROJECTS_SECTION.PROJECT_2.Team_Size' | translate }}</span>
+        <span class="role-badge">{{ 'PROJECTS_SECTION.PROJECT_2.ROLE' | translate }}</span>
+      </div>
+      <div class="tech-tags">
+        <span>Angular</span><span>.NET C#</span><span>SQL Server</span>
+      </div>
       <a [href]="'PROJECTS_SECTION.PROJECT_2.LINK' | translate" target="_blank" rel="noopener">{{ 'VIEW_PROJECT' | translate }}</a>
     </div>
 
-    <div class="project-card">
-      <h3>{{ 'PROJECTS_SECTION.PROJECT_3.TITLE' | translate }}</h3>
+    <div class="project-card reveal">
+      <div class="project-header">
+        <div class="project-icon portfolio">
+          <svg viewBox="0 0 24 24"><path d="M20 6h-4V4c0-1.1-.9-2-2-2h-4c-1.1 0-2 .9-2 2v2H4c-1.1 0-2 .9-2 2v11c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2zm-6 0h-4V4h4v2z"/></svg>
+        </div>
+        <h3>{{ 'PROJECTS_SECTION.PROJECT_3.TITLE' | translate }}</h3>
+      </div>
       <p>{{ 'PROJECTS_SECTION.PROJECT_3.DESCRIPTION' | translate }}</p>
-      <p class="tech">{{ 'PROJECTS_SECTION.PROJECT_3.TECHNOLOGIES_USED' | translate }}</p>
-      <p class="team">{{ 'PROJECTS_SECTION.PROJECT_3.Team_Size' | translate }}</p>
-      <p class="role">{{ 'PROJECTS_SECTION.PROJECT_3.ROLE' | translate }}</p>
+      <div class="project-meta">
+        <span class="team-badge">{{ 'PROJECTS_SECTION.PROJECT_3.Team_Size' | translate }}</span>
+        <span class="role-badge">{{ 'PROJECTS_SECTION.PROJECT_3.ROLE' | translate }}</span>
+      </div>
+      <div class="tech-tags">
+        <span>Angular</span><span>TypeScript</span><span>CSS3</span>
+      </div>
       <a [href]="'PROJECTS_SECTION.PROJECT_3.LINK' | translate" target="_blank" rel="noopener">{{ 'VIEW_PROJECT' | translate }}</a>
     </div>
 
-    <div class="project-card">
-      <h3>{{ 'PROJECTS_SECTION.PROJECT_4.TITLE' | translate }}</h3>
+    <div class="project-card reveal">
+      <div class="project-header">
+        <div class="project-icon farm">
+          <svg viewBox="0 0 24 24"><path d="M12 22c4.97 0 9-4.03 9-9-4.97 0-9 4.03-9 9zM5.6 10.25c0 1.38 1.12 2.5 2.5 2.5.53 0 1.01-.16 1.42-.44l-.02.19c0 1.38 1.12 2.5 2.5 2.5s2.5-1.12 2.5-2.5l-.02-.19c.4.28.89.44 1.42.44 1.38 0 2.5-1.12 2.5-2.5 0-1-.59-1.85-1.43-2.25.84-.4 1.43-1.25 1.43-2.25 0-1.38-1.12-2.5-2.5-2.5-.53 0-1.01.16-1.42.44l.02-.19C14.5 2.12 13.38 1 12 1S9.5 2.12 9.5 3.5l.02.19c-.4-.28-.89-.44-1.42-.44-1.38 0-2.5 1.12-2.5 2.5 0 1 .59 1.85 1.43 2.25-.84.4-1.43 1.25-1.43 2.25zM12 5.5c1.38 0 2.5 1.12 2.5 2.5s-1.12 2.5-2.5 2.5S9.5 9.38 9.5 8s1.12-2.5 2.5-2.5zM3 13c0 4.97 4.03 9 9 9 0-4.97-4.03-9-9-9z"/></svg>
+        </div>
+        <h3>{{ 'PROJECTS_SECTION.PROJECT_4.TITLE' | translate }}</h3>
+      </div>
       <p>{{ 'PROJECTS_SECTION.PROJECT_4.DESCRIPTION' | translate }}</p>
-      <p class="tech">{{ 'PROJECTS_SECTION.PROJECT_4.TECHNOLOGIES_USED' | translate }}</p>
-      <p class="team">{{ 'PROJECTS_SECTION.PROJECT_4.Team_Size' | translate }}</p>
-      <p class="role">{{ 'PROJECTS_SECTION.PROJECT_4.ROLE' | translate }}</p>
+      <div class="project-meta">
+        <span class="team-badge">{{ 'PROJECTS_SECTION.PROJECT_4.Team_Size' | translate }}</span>
+        <span class="role-badge">{{ 'PROJECTS_SECTION.PROJECT_4.ROLE' | translate }}</span>
+      </div>
+      <div class="tech-tags">
+        <span>C#</span><span>MS Access</span>
+      </div>
       <a [href]="'PROJECTS_SECTION.PROJECT_4.LINK' | translate" target="_blank" rel="noopener">{{ 'VIEW_PROJECT' | translate }}</a>
     </div>
 
-    <div class="project-card">
-      <h3>{{ 'PROJECTS_SECTION.PROJECT_5.TITLE' | translate }}</h3>
+    <div class="project-card reveal">
+      <div class="project-header">
+        <div class="project-icon api">
+          <svg viewBox="0 0 24 24"><path d="M9.4 16.6L4.8 12l4.6-4.6L8 6l-6 6 6 6 1.4-1.4zm5.2 0l4.6-4.6-4.6-4.6L16 6l6 6-6 6-1.4-1.4z"/></svg>
+        </div>
+        <h3>{{ 'PROJECTS_SECTION.PROJECT_5.TITLE' | translate }}</h3>
+      </div>
       <p>{{ 'PROJECTS_SECTION.PROJECT_5.DESCRIPTION' | translate }}</p>
-      <p class="tech">{{ 'PROJECTS_SECTION.PROJECT_5.TECHNOLOGIES_USED' | translate }}</p>
-      <p class="team">{{ 'PROJECTS_SECTION.PROJECT_5.Team_Size' | translate }}</p>
-      <p class="role">{{ 'PROJECTS_SECTION.PROJECT_5.ROLE' | translate }}</p>
+      <div class="project-meta">
+        <span class="team-badge">{{ 'PROJECTS_SECTION.PROJECT_5.Team_Size' | translate }}</span>
+        <span class="role-badge">{{ 'PROJECTS_SECTION.PROJECT_5.ROLE' | translate }}</span>
+      </div>
+      <div class="tech-tags">
+        <span>ASP.NET Core</span><span>C#</span><span>SQL Server</span><span>MongoDB</span><span>Angular</span>
+      </div>
       <a [href]="'PROJECTS_SECTION.PROJECT_5.LINK' | translate" target="_blank" rel="noopener">{{ 'VIEW_PROJECT' | translate }}</a>
     </div>
 

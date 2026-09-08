@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, AfterViewInit } from '@angular/core';
 import { TranslatePipe } from '../../Pipe/translate.pipe';
 
 @Component({
@@ -7,8 +7,7 @@ import { TranslatePipe } from '../../Pipe/translate.pipe';
   templateUrl: './projects.html',
   styleUrl: './projects.css',
 })
-export class Projects {
-  
+export class Projects implements AfterViewInit {
   ngAfterViewInit() {
     const observer = new IntersectionObserver((entries) => {
       entries.forEach(entry => {
@@ -16,8 +15,8 @@ export class Projects {
           entry.target.classList.add('visible');
         }
       });
-    }, { threshold: 0.15 });
+    }, { threshold: 0.1 });
 
-    document.querySelectorAll('.project-card').forEach(el => observer.observe(el));
+    document.querySelectorAll('.projects-container .reveal').forEach(el => observer.observe(el));
   }
 }

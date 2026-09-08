@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, AfterViewInit } from '@angular/core';
 import { TranslatePipe } from '../../Pipe/translate.pipe';
 
 @Component({
@@ -7,6 +7,16 @@ import { TranslatePipe } from '../../Pipe/translate.pipe';
   templateUrl: './about.html',
   styleUrl: './about.css',
 })
-export class About {
- 
+export class About implements AfterViewInit {
+  ngAfterViewInit() {
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll('.about-container .reveal').forEach(el => observer.observe(el));
+  }
 }

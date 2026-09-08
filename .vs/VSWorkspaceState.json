@@ -1,9 +1,12 @@
 {
   "ExpandedNodes": [
     "",
-    "\\assets",
     "\\public",
-    "\\src"
+    "\\public\\i18n",
+    "\\src",
+    "\\src\\app",
+    "\\src\\components",
+    "\\src\\components\\about"
   ],
   "PreviewInSolutionExplorer": false
 }

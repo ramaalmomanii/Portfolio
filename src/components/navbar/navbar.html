@@ -4,16 +4,34 @@
   <ul class="nav-links">
     <li (click)="scrollTo('home')">{{ 'HOME' | translate }}</li>
     <li (click)="scrollTo('about')">{{ 'ABOUT' | translate }}</li>
+    <li (click)="scrollTo('experience')">{{ 'EXPERIENCE_LINK' | translate }}</li>
     <li (click)="scrollTo('projects')">{{ 'PROJECTS' | translate }}</li>
     <li (click)="scrollTo('contact')">{{ 'CONTACT' | translate }}</li>
   </ul>
 
-  <button class="lang-btn" (click)="toggleLang()">
-    {{ lang === 'en' ? 'العربية' : 'English' }}
-  </button>
+  <div class="navbar-controls">
+    <div class="palette-wrapper">
+      <button class="palette-btn" (click)="togglePalette()" [attr.aria-label]="'Theme color'">
+        <span class="palette-dot" [style.background]="getAccentColor()"></span>
+      </button>
+      <div class="palette-menu" [class.open]="showPalette">
+        <div
+          class="palette-swatch"
+          *ngFor="let accent of accents"
+          [class.active]="selectedAccent === accent.id"
+          [style.background]="accent.color"
+          (click)="setAccent(accent.id)"
+          [attr.aria-label]="accent.id"
+        ></div>
+      </div>
+    </div>
 
-  <button class="theme-toggle" (click)="toggleTheme()" [class.dark]="isDark">
-    <span class="toggle-circle">{{ isDark ? '🌙' : '☀️' }}</span>
-  </button>
+    <button class="lang-btn" (click)="toggleLang()">
+      {{ lang === 'en' ? 'العربية' : 'English' }}
+    </button>
 
+    <button class="theme-toggle" (click)="toggleTheme()" [class.dark]="isDark">
+      <span class="toggle-circle">{{ isDark ? '🌙' : '☀️' }}</span>
+    </button>
+  </div>
 </nav>
