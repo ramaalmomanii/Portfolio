@@ -8,6 +8,11 @@ import { TranslatePipe } from '../../Pipe/translate.pipe';
   styleUrl: './projects.css',
 })
 export class Projects implements AfterViewInit {
+  protected readonly crmaTech = [
+    '.NET 10', 'ASP.NET Core Web API', 'Angular 20 (SSR)', 'PrimeNG', 'MongoDB',
+    'JWT', 'Clean Architecture', 'xUnit',
+  ];
+
   ngAfterViewInit() {
     const observer = new IntersectionObserver((entries) => {
       entries.forEach(entry => {

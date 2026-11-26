@@ -1,5 +1,4 @@
 import { Component, OnInit } from '@angular/core';
-import { CommonModule } from '@angular/common';
 import { TranslateService } from '../../services/translate.service';
 import { TranslatePipe } from '../../Pipe/translate.pipe';
 
@@ -10,14 +9,41 @@ interface Accent {
 
 @Component({
   selector: 'app-navbar',
-  imports: [CommonModule, TranslatePipe],
+  imports: [TranslatePipe],
   templateUrl: './navbar.html',
   styleUrls: ['./navbar.css'],
+  host: {
+    '(window:scroll)': 'onScroll()',
+  },
 })
 export class Navbar implements OnInit {
   lang = 'en';
   isDark = false;
   showPalette = false;
+  scrolled = false;
+  activeSection = 'home';
+
+  readonly links = [
+    { id: 'home', label: 'HOME' },
+    { id: 'about', label: 'ABOUT' },
+    { id: 'experience', label: 'EXPERIENCE_LINK' },
+    { id: 'projects', label: 'PROJECTS' },
+    { id: 'contact', label: 'CONTACT' },
+  ];
+
+  onScroll() {
+    this.scrolled = window.scrollY > 10;
+    // The active link is the last section whose top has passed the navbar.
+    let current = this.links[0].id;
+    for (const link of this.links) {
+      const el = document.getElementById(link.id);
+      if (el && el.getBoundingClientRect().top <= 120) current = link.id;
+    }
+    if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) {
+      current = this.links[this.links.length - 1].id;
+    }
+    this.activeSection = current;
+  }
 
   accents: Accent[] = [
     { id: 'blue', color: '#3b82f6' },
@@ -81,7 +107,8 @@ export class Navbar implements OnInit {
     return found ? found.color : '#3b82f6';
   }
 
-  scrollTo(id: string) {
+  scrollTo(id: string, event?: Event) {
+    event?.preventDefault();
     this.showPalette = false;
     document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' });
   }

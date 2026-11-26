@@ -1,29 +1,38 @@
-import { Component, OnInit, OnDestroy, AfterViewInit } from '@angular/core';
+import { Component, OnInit, OnDestroy, AfterViewInit, inject } from '@angular/core';
 import { TranslatePipe } from '../../Pipe/translate.pipe';
-import { TranslateService } from '../../services/translate.service';
+import { CvBuilderService } from '../../services/cv-builder.service';
 
 @Component({
   selector: 'app-home',
-  standalone: true,
   imports: [TranslatePipe],
   templateUrl: './home.html',
   styleUrl: './home.css',
 })
 export class Home implements OnInit, OnDestroy, AfterViewInit {
+  private readonly cvBuilder = inject(CvBuilderService);
+
   typedText = '';
   private phrases: string[] = [];
   private phraseIndex = 0;
   private charIndex = 0;
   private isDeleting = false;
-  private timeoutId: any;
+  private timeoutId?: ReturnType<typeof setTimeout>;
 
-  constructor(private translateService: TranslateService) {}
+  openCvBuilder() {
+    this.cvBuilder.open();
+  }
+
+  scrollToAbout(event: Event) {
+    event.preventDefault();
+    document.getElementById('about')?.scrollIntoView({ behavior: 'smooth' });
+  }
 
   ngOnInit() {
     this.phrases = [
-      'Web Developer',
-      '.NET C# Angular',
       'Full-Stack Developer',
+      'Building a SaaS platform',
+      '.NET C# Angular',
+      'Web Developer',
       'UI Designer'
     ];
     this.typeEffect();

@@ -1,9 +1,19 @@
 <div class="home-container">
+  <div class="hero-bg" aria-hidden="true">
+    <span class="blob b1"></span>
+    <span class="blob b2"></span>
+    <span class="blob b3"></span>
+    <span class="hero-grid"></span>
+  </div>
+
   <div class="hero-content">
     <div class="profile-pic-wrapper reveal">
-      <img src="/cutme.png" [attr.alt]="'WELCOME' | translate" class="profile-pic" />
+      <img src="/rama.webp" [attr.alt]="'RAMA_AL_MOMANI' | translate" class="profile-pic" />
       <div class="profile-ring"></div>
     </div>
+
+    <span class="hero-badge reveal"><span class="live-dot"></span>{{ 'CURRENTLY_AT' | translate }}</span>
+
     <h1 class="reveal">{{ 'RAMA_AL_MOMANI' | translate }}</h1>
     <div class="typed-wrapper reveal">
       <span class="typed-text">{{ typedText }}</span>
@@ -13,10 +23,24 @@
     <p class="details reveal">{{ 'DESCRIPTION_MORE_DETAILS' | translate }}</p>
 
     <div class="hero-actions reveal">
-      <a class="cv-button" href="/Rama_ALMomani.CV.pdf" download target="_blank" rel="noopener">
+      <button type="button" class="cv-button build" (click)="openCvBuilder()">
+        <svg viewBox="0 0 24 24" class="icon"><path d="M19 9l1.25-2.75L23 5l-2.75-1.25L19 1l-1.25 2.75L15 5l2.75 1.25L19 9zm-7.5.5L9 4 6.5 9.5 1 12l5.5 2.5L9 20l2.5-5.5L17 12l-5.5-2.5zM19 15l-1.25 2.75L15 19l2.75 1.25L19 23l1.25-2.75L23 19l-2.75-1.25L19 15z"/></svg>
+        {{ 'BUILD_CV' | translate }}
+      </button>
+      <a class="cv-button outline" href="/Rama_ALMomani.CV.pdf" download target="_blank" rel="noopener">
         <svg viewBox="0 0 24 24" class="icon"><path d="M5 20h14v-2H5v2zM12 2v12.6l4.3-4.3 1.4 1.4L12 18 6.3 12l1.4-1.4L12 14.6V2h0z" /></svg>
         {{ 'DOWNLOAD_CV' | translate }}
       </a>
     </div>
+
+    <div class="hero-stats reveal">
+      <div><strong>6</strong><span>{{ 'STATS.PROJECTS' | translate }}</span></div>
+      <div><strong>4</strong><span>{{ 'STATS.CERTIFICATES' | translate }}</span></div>
+      <div><strong>1</strong><span>{{ 'STATS.BOOK' | translate }}</span></div>
+    </div>
   </div>
+
+  <a class="scroll-hint" href="#about" (click)="scrollToAbout($event)" [attr.aria-label]="'SCROLL' | translate">
+    <span class="mouse"><span class="wheel"></span></span>
+  </a>
 </div>

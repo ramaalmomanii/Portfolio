@@ -85,6 +85,18 @@
       "Team_Size": "حجم الفريق: تدريب فردي",
       "ROLE": "الدور: مطورة متكاملة (Full-Stack)",
       "LINK": "https://github.com/ramaalmomanii/API"
+    },
+    "FEATURED": "مشروع مميز · قيد التطوير",
+    "PROJECT_6": {
+      "TITLE": "CRMA — منصة SaaS لمواقع شركات الهندسة والعمارة",
+      "DESCRIPTION": "منصة SaaS متعددة الشركات تمنح كل شركة هندسية أو معمارية موقعًا خاصًا ثنائي اللغة (عربي / إنجليزي) على عنوانها الخاص، مع لوحة تحكم لإدارة المشاريع والخدمات والطلبات والهوية البصرية، إضافة إلى الاشتراكات والدفع اليدوي ولوحة Super Admin لإدارة المنصة.",
+      "STATUS": "قيد التطوير — الإطلاق قريبًا",
+      "ROLE": "الدور: مطورة متكاملة — تصميم المعمارية والواجهة الخلفية والواجهة الأمامية وقاعدة البيانات",
+      "FEATURE_1": "قاعدة بيانات وملفات ونطاق فرعي مستقل لكل شركة",
+      "FEATURE_2": "خطط واشتراكات مع الدفع عبر CliQ أو التحويل البنكي",
+      "FEATURE_3": "موقع عام قابل للتخصيص بالكامل: الشعار والألوان والمحتوى وفيديوهات المشاريع",
+      "FEATURE_4": "لوحة Super Admin: الشركات وقوالب البريد والإشعارات الفورية وسجل النشاط",
+      "LINK": ""
     }
   },
   "ABOUT_SECTION": {
@@ -104,7 +116,7 @@
     "CERT_2_LINK": "https://learn.nvidia.com/certificates?id=MrveYIAhQwOpwBUAxIFx0w",
     "CERT_3": "برنامج أنا أشارك (كانون الأول 2022)",
     "HTUX_WALLET_TEXT": "تطوير الويب المتكامل (Full Stack) - HTUx (كانون الأول 2024)",
-    "HTUX_WALLET_LINK": "https://www.credential.net/profile/ramaalmomani740415/wallet",
+    "HTUX_WALLET_LINK": "https://www.credential.net/profile/ramaalmomani/wallet",
     "HTUX_WEBSITE_LINK": "https://htux.org/"
   },
   "CONTACT_SECTION": {
@@ -118,5 +130,48 @@
     "GITHUB": "https://github.com/ramaalmomanii?tab=repositories",
     "FACEBOOK": "https://www.facebook.com/share/1DQn4WypQf/",
     "YOUTUBE": "https://youtube.com/@rama.almomani"
+  },
+  "BUILD_CV": "أنشئ سيرتي الذاتية مباشرة",
+  "COMING_SOON": "الرابط قريبًا",
+  "CURRENTLY_AT": "مهندسة برمجيات في دليل لتكنولوجيا المعلومات",
+  "SCROLL": "مرّر",
+  "STATS": {
+    "PROJECTS": "مشاريع",
+    "CERTIFICATES": "شهادات",
+    "BOOK": "كتاب منشور"
+  },
+  "CV": {
+    "TITLE": "منشئ السيرة الذاتية المباشر",
+    "BUILDING": "جاري إنشاء نسختك من سيرتي الذاتية…",
+    "DONE": "سيرتك الذاتية جاهزة!",
+    "STEP_PROFILE": "تحميل الملف الشخصي",
+    "STEP_EXPERIENCE": "إضافة الخبرات",
+    "STEP_PROJECTS": "اختيار المشاريع",
+    "STEP_EDUCATION": "إضافة التعليم",
+    "STEP_SKILLS": "ترتيب المهارات",
+    "STEP_FINAL": "اللمسات الأخيرة",
+    "SUMMARY": "نبذة",
+    "EXPERIENCE": "الخبرة",
+    "PROJECTS": "مشاريع مختارة",
+    "EDUCATION": "التعليم",
+    "SKILLS": "المهارات التقنية",
+    "SOFT_SKILLS": "المهارات الشخصية",
+    "SOFT_SKILLS_LIST": "حل المشكلات · العمل الجماعي · التواصل · المرونة · التعلم المستمر",
+    "CERTIFICATIONS": "الشهادات",
+    "ACTIVITIES": "التطوع والأنشطة",
+    "CONTACT": "التواصل",
+    "TRAINING_ROLE": "مطوّرة ASP.NET Core متدربة",
+    "TRAINING_PERIOD": "أيار – تشرين الأول 2025",
+    "TRAINING_DESC": "بناء أنظمة متكاملة لإدارة مدرسة وصالة رياضية ومتجر إلكتروني باستخدام C# و ASP.NET Core و SQL Server و MongoDB و Angular.",
+    "EDU_DEGREE": "بكالوريوس علوم الحاسوب — جامعة اليرموك",
+    "EDU_PERIOD": "أيلول 2021 – تموز 2025",
+    "EDU_GRADE": "التقدير: جيد جدًا (معدل 82.2)",
+    "HTUX": "مسار تطوير الويب المتكامل (Full Stack) — HTUx (كانون الأول 2024)",
+    "IN_DEV": "قيد التطوير",
+    "PRINT": "حفظ كـ PDF",
+    "DOWNLOAD_ORIGINAL": "تحميل النسخة الأصلية PDF",
+    "REPLAY": "أعد الإنشاء",
+    "SKIP": "تخطي الحركة",
+    "CLOSE": "إغلاق"
   }
 }

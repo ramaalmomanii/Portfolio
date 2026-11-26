@@ -2,6 +2,56 @@
   <h2 class="section-title reveal">{{ 'PROJECTS_SECTION.TITLE' | translate }}</h2>
   <p class="section-desc reveal">{{ 'PROJECTS_SECTION.DESCRIPTION' | translate }}</p>
 
+  <article class="featured-project reveal">
+    <div class="featured-body">
+      <span class="featured-badge"><span class="live-dot"></span>{{ 'PROJECTS_SECTION.FEATURED' | translate }}</span>
+      <h3>{{ 'PROJECTS_SECTION.PROJECT_6.TITLE' | translate }}</h3>
+      <p>{{ 'PROJECTS_SECTION.PROJECT_6.DESCRIPTION' | translate }}</p>
+      <ul class="featured-list">
+        <li>{{ 'PROJECTS_SECTION.PROJECT_6.FEATURE_1' | translate }}</li>
+        <li>{{ 'PROJECTS_SECTION.PROJECT_6.FEATURE_2' | translate }}</li>
+        <li>{{ 'PROJECTS_SECTION.PROJECT_6.FEATURE_3' | translate }}</li>
+        <li>{{ 'PROJECTS_SECTION.PROJECT_6.FEATURE_4' | translate }}</li>
+      </ul>
+      <div class="project-meta">
+        <span class="role-badge">{{ 'PROJECTS_SECTION.PROJECT_6.ROLE' | translate }}</span>
+      </div>
+      <div class="tech-tags">
+        @for (tech of crmaTech; track tech) {
+          <span>{{ tech }}</span>
+        }
+      </div>
+      @if ('PROJECTS_SECTION.PROJECT_6.LINK' | translate; as link) {
+        <a class="featured-cta" [href]="link" target="_blank" rel="noopener">{{ 'VIEW_PROJECT' | translate }}</a>
+      } @else {
+        <span class="featured-cta soon">
+          <svg viewBox="0 0 24 24" class="icon"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 11H8v-2h3V6h2v7z"/></svg>
+          {{ 'COMING_SOON' | translate }}
+        </span>
+      }
+    </div>
+
+    <div class="featured-mock" aria-hidden="true">
+      <div class="mock-window">
+        <div class="mock-bar"><i></i><i></i><i></i><span>your-firm.crma</span></div>
+        <div class="mock-content">
+          <div class="mock-side"><b></b><b></b><b></b><b></b><b></b></div>
+          <div class="mock-main">
+            <div class="mock-stats"><div></div><div></div><div></div></div>
+            <div class="mock-chart">
+              <span style="--h: 40%"></span><span style="--h: 65%"></span><span style="--h: 50%"></span>
+              <span style="--h: 80%"></span><span style="--h: 60%"></span><span style="--h: 92%"></span>
+            </div>
+            <div class="mock-rows"><div></div><div></div><div></div></div>
+          </div>
+        </div>
+      </div>
+      <div class="mock-chip chip-1">🏢 Multi-tenant</div>
+      <div class="mock-chip chip-2">💳 Subscriptions</div>
+      <div class="mock-chip chip-3">🌐 AR / EN</div>
+    </div>
+  </article>
+
   <div class="projects-grid">
 
     <div class="project-card reveal">

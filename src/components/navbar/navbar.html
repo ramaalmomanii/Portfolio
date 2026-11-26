@@ -1,28 +1,32 @@
-<nav class="navbar">
-  <div class="logo">{{ 'RAMA_AL_MOMANI' | translate }}</div>
+<nav class="navbar" [class.scrolled]="scrolled">
+  <a class="logo" href="#home" (click)="scrollTo('home', $event)">{{ 'RAMA_AL_MOMANI' | translate }}</a>
 
   <ul class="nav-links">
-    <li (click)="scrollTo('home')">{{ 'HOME' | translate }}</li>
-    <li (click)="scrollTo('about')">{{ 'ABOUT' | translate }}</li>
-    <li (click)="scrollTo('experience')">{{ 'EXPERIENCE_LINK' | translate }}</li>
-    <li (click)="scrollTo('projects')">{{ 'PROJECTS' | translate }}</li>
-    <li (click)="scrollTo('contact')">{{ 'CONTACT' | translate }}</li>
+    @for (link of links; track link.id) {
+      <li>
+        <a [href]="'#' + link.id" [class.active]="activeSection === link.id" (click)="scrollTo(link.id, $event)">
+          {{ link.label | translate }}
+        </a>
+      </li>
+    }
   </ul>
 
   <div class="navbar-controls">
     <div class="palette-wrapper">
-      <button class="palette-btn" (click)="togglePalette()" [attr.aria-label]="'Theme color'">
+      <button class="palette-btn" (click)="togglePalette()" aria-label="Theme color">
         <span class="palette-dot" [style.background]="getAccentColor()"></span>
       </button>
       <div class="palette-menu" [class.open]="showPalette">
-        <div
-          class="palette-swatch"
-          *ngFor="let accent of accents"
-          [class.active]="selectedAccent === accent.id"
-          [style.background]="accent.color"
-          (click)="setAccent(accent.id)"
-          [attr.aria-label]="accent.id"
-        ></div>
+        @for (accent of accents; track accent.id) {
+          <button
+            type="button"
+            class="palette-swatch"
+            [class.active]="selectedAccent === accent.id"
+            [style.background]="accent.color"
+            (click)="setAccent(accent.id)"
+            [attr.aria-label]="accent.id"
+          ></button>
+        }
       </div>
     </div>
 
@@ -30,7 +34,7 @@
       {{ lang === 'en' ? 'العربية' : 'English' }}
     </button>
 
-    <button class="theme-toggle" (click)="toggleTheme()" [class.dark]="isDark">
+    <button class="theme-toggle" (click)="toggleTheme()" [class.dark]="isDark" aria-label="Dark mode">
       <span class="toggle-circle">{{ isDark ? '🌙' : '☀️' }}</span>
     </button>
   </div>

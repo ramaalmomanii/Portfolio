@@ -85,6 +85,18 @@
       "Team_Size": "Team size: Individual training",
       "ROLE": "Role: Full-stack developer",
       "LINK": "https://github.com/ramaalmomanii/API"
+    },
+    "FEATURED": "Featured · In development",
+    "PROJECT_6": {
+      "TITLE": "CRMA — SaaS Platform for Engineering & Architecture Firms",
+      "DESCRIPTION": "A multi-tenant SaaS platform that gives every engineering or architecture firm its own bilingual (Arabic / English) website on its own address, with an admin panel to manage projects, services, inquiries and branding — plus subscriptions, manual payments and a Super Admin console.",
+      "STATUS": "In development — launching soon",
+      "ROLE": "Role: Full-stack developer — architecture, backend, frontend and database",
+      "FEATURE_1": "Separate database, files and sub-domain for every company",
+      "FEATURE_2": "Plans and subscriptions with CliQ / bank transfer payments",
+      "FEATURE_3": "White-label public site: logo, colors, content and project videos",
+      "FEATURE_4": "Super Admin console: companies, email templates, live notifications and activity log",
+      "LINK": ""
     }
   },
   "ABOUT_SECTION": {
@@ -104,7 +116,7 @@
     "CERT_2_LINK": "https://learn.nvidia.com/certificates?id=MrveYIAhQwOpwBUAxIFx0w",
     "CERT_3": "Ana Usharek Program (Dec 2022)",
     "HTUX_WALLET_TEXT": "Full Stack Web Development - HTUx (Dec 2024)",
-    "HTUX_WALLET_LINK": "https://www.credential.net/profile/ramaalmomani740415/wallet",
+    "HTUX_WALLET_LINK": "https://www.credential.net/profile/ramaalmomani/wallet",
     "HTUX_WEBSITE_LINK": "https://htux.org/"
   },
   "CONTACT_SECTION": {
@@ -118,5 +130,48 @@
     "GITHUB": "https://github.com/ramaalmomanii?tab=repositories",
     "FACEBOOK": "https://www.facebook.com/share/1DQn4WypQf/",
     "YOUTUBE": "https://youtube.com/@rama.almomani"
+  },
+  "BUILD_CV": "Build my CV live",
+  "COMING_SOON": "Live link coming soon",
+  "CURRENTLY_AT": "Junior Software Engineer @ Dalil IT",
+  "SCROLL": "Scroll",
+  "STATS": {
+    "PROJECTS": "Projects",
+    "CERTIFICATES": "Certificates",
+    "BOOK": "Published book"
+  },
+  "CV": {
+    "TITLE": "Live CV builder",
+    "BUILDING": "Building your copy of my CV…",
+    "DONE": "Your CV is ready!",
+    "STEP_PROFILE": "Loading profile",
+    "STEP_EXPERIENCE": "Adding experience",
+    "STEP_PROJECTS": "Picking projects",
+    "STEP_EDUCATION": "Adding education",
+    "STEP_SKILLS": "Listing skills",
+    "STEP_FINAL": "Final touches",
+    "SUMMARY": "Profile",
+    "EXPERIENCE": "Experience",
+    "PROJECTS": "Selected projects",
+    "EDUCATION": "Education",
+    "SKILLS": "Technical skills",
+    "SOFT_SKILLS": "Soft skills",
+    "SOFT_SKILLS_LIST": "Problem solving · Teamwork · Communication · Adaptability · Continuous learning",
+    "CERTIFICATIONS": "Certifications",
+    "ACTIVITIES": "Volunteering & activities",
+    "CONTACT": "Contact",
+    "TRAINING_ROLE": "ASP.NET Core Developer Trainee",
+    "TRAINING_PERIOD": "May – Oct 2025",
+    "TRAINING_DESC": "Built full-stack School Management, Gym and E-Commerce systems with C#, ASP.NET Core, SQL Server, MongoDB and Angular.",
+    "EDU_DEGREE": "B.Sc. Computer Science — Yarmouk University",
+    "EDU_PERIOD": "Sep 2021 – Jul 2025",
+    "EDU_GRADE": "Grade: Very Good (GPA 82.2)",
+    "HTUX": "Full Stack Web Development track — HTUx (Dec 2024)",
+    "IN_DEV": "In development",
+    "PRINT": "Save as PDF",
+    "DOWNLOAD_ORIGINAL": "Download original PDF",
+    "REPLAY": "Build again",
+    "SKIP": "Skip animation",
+    "CLOSE": "Close"
   }
 }

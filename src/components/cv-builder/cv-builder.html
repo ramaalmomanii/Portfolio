@@ -1,0 +1,204 @@
+@if (isOpen()) {
+  <div class="cv-overlay" role="dialog" aria-modal="true" [attr.aria-label]="'CV.TITLE' | translate">
+    <div class="cv-backdrop" (click)="close()"></div>
+
+    <div class="cv-shell">
+      <!-- Control panel -->
+      <aside class="cv-panel">
+        <div class="cv-panel-head">
+          <h2>{{ 'CV.TITLE' | translate }}</h2>
+          <button class="cv-icon-btn" (click)="close()" [attr.aria-label]="'CV.CLOSE' | translate">
+            <svg viewBox="0 0 24 24"><path d="M19 6.4 17.6 5 12 10.6 6.4 5 5 6.4 10.6 12 5 17.6 6.4 19 12 13.4 17.6 19 19 17.6 13.4 12z"/></svg>
+          </button>
+        </div>
+
+        <p class="cv-status" [class.ok]="done()" aria-live="polite">
+          @if (done()) {
+            <span class="cv-status-icon">✓</span> {{ 'CV.DONE' | translate }}
+          } @else {
+            <span class="cv-spinner"></span> {{ 'CV.BUILDING' | translate }}
+          }
+        </p>
+
+        <div class="cv-progress" role="progressbar" [attr.aria-valuenow]="progress()" aria-valuemin="0" aria-valuemax="100">
+          <div class="cv-progress-fill" [style.width.%]="progress()"></div>
+          <span class="cv-progress-label">{{ progress() }}%</span>
+        </div>
+
+        <ol class="cv-steps">
+          @for (key of steps; track key; let i = $index) {
+            <li [class.active]="step() === i + 1" [class.complete]="step() > i + 1">
+              <span class="cv-step-dot">
+                @if (step() > i + 1) { ✓ } @else { {{ i + 1 }} }
+              </span>
+              {{ key | translate }}
+            </li>
+          }
+        </ol>
+
+        <div class="cv-actions">
+          @if (done()) {
+            <button class="cv-btn primary" (click)="print()">
+              <svg viewBox="0 0 24 24"><path d="M19 8H5a3 3 0 0 0-3 3v6h4v4h12v-4h4v-6a3 3 0 0 0-3-3zm-3 11H8v-5h8v5zm3-7a1 1 0 1 1 0-2 1 1 0 0 1 0 2zM18 3H6v4h12V3z"/></svg>
+              {{ 'CV.PRINT' | translate }}
+            </button>
+            <a class="cv-btn" href="/Rama_ALMomani.CV.pdf" download target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24"><path d="M5 20h14v-2H5v2zM12 2v12.6l4.3-4.3 1.4 1.4L12 18l-5.7-6 1.4-1.4 4.3 4.3V2z"/></svg>
+              {{ 'CV.DOWNLOAD_ORIGINAL' | translate }}
+            </a>
+            <button class="cv-btn ghost" (click)="build()">↻ {{ 'CV.REPLAY' | translate }}</button>
+          } @else {
+            <button class="cv-btn ghost" (click)="skip()">⏭ {{ 'CV.SKIP' | translate }}</button>
+          }
+        </div>
+      </aside>
+
+      <!-- The paper -->
+      <div class="cv-stage">
+        <article class="cv-paper" [class.done]="done()">
+          @if (done()) { <div class="cv-shine" aria-hidden="true"></div> }
+
+          <header class="cv-head">
+            <div class="cv-photo" [class.in]="step() >= 1">
+              <img src="/rama.webp" alt="" />
+            </div>
+            <div class="cv-head-text">
+              <h1 class="cv-name">{{ typedName() }}@if (!done()) {<span class="cv-caret"></span>}</h1>
+              @if (step() >= 1) {
+                <p class="cv-role cv-in">{{ 'WORK_EXPERIENCE.ROLE' | translate }} · <bdi dir="ltr">Angular &amp; .NET (C#)</bdi></p>
+                <ul class="cv-contact cv-in">
+                  <li>✉ {{ 'CONTACT_SECTION.EMAIL' | translate }}</li>
+                  <li>☎ {{ 'CONTACT_SECTION.PHONE' | translate }}</li>
+                  <li>📍 {{ 'CONTACT_SECTION.ADDRESS' | translate }}</li>
+                  <li>in/rama-al-momani</li>
+                  <li>github.com/ramaalmomanii</li>
+                </ul>
+              } @else {
+                <div class="cv-skel w-60"></div>
+                <div class="cv-skel w-90"></div>
+              }
+            </div>
+          </header>
+
+          <div class="cv-cols">
+            <div class="cv-col-main">
+              <section class="cv-sec" [class.writing]="isWriting(1)">
+                <h4>{{ 'CV.SUMMARY' | translate }}</h4>
+                @if (step() >= 1) {
+                  <p class="cv-in">{{ 'DESCRIPTION' | translate }} {{ 'DESCRIPTION_MORE_DETAILS' | translate }}</p>
+                } @else {
+                  <div class="cv-skel"></div><div class="cv-skel w-80"></div>
+                }
+              </section>
+
+              <section class="cv-sec" [class.writing]="isWriting(2)">
+                <h4>{{ 'CV.EXPERIENCE' | translate }}</h4>
+                @if (step() >= 2) {
+                  <div class="cv-item cv-in" style="--d: 0">
+                    <div class="cv-item-head">
+                      <strong>{{ 'WORK_EXPERIENCE.ROLE' | translate }} — {{ 'WORK_EXPERIENCE.COMPANY' | translate }}</strong>
+                      <span>{{ 'WORK_EXPERIENCE.PERIOD' | translate }}</span>
+                    </div>
+                    <ul>
+                      <li>{{ 'WORK_EXPERIENCE.BULLET_1' | translate }}</li>
+                      <li>{{ 'WORK_EXPERIENCE.BULLET_2' | translate }}</li>
+                    </ul>
+                  </div>
+                  <div class="cv-item cv-in" style="--d: 1">
+                    <div class="cv-item-head">
+                      <strong>{{ 'CV.TRAINING_ROLE' | translate }}</strong>
+                      <span>{{ 'CV.TRAINING_PERIOD' | translate }}</span>
+                    </div>
+                    <p>{{ 'CV.TRAINING_DESC' | translate }}</p>
+                  </div>
+                } @else {
+                  <div class="cv-skel w-70"></div><div class="cv-skel"></div><div class="cv-skel w-80"></div>
+                }
+              </section>
+
+              <section class="cv-sec" [class.writing]="isWriting(3)">
+                <h4>{{ 'CV.PROJECTS' | translate }}</h4>
+                @if (step() >= 3) {
+                  <div class="cv-item cv-in" style="--d: 0">
+                    <div class="cv-item-head">
+                      <strong>{{ 'PROJECTS_SECTION.PROJECT_6.TITLE' | translate }}</strong>
+                      <span class="cv-tag">{{ 'CV.IN_DEV' | translate }}</span>
+                    </div>
+                    <p>{{ 'PROJECTS_SECTION.PROJECT_6.DESCRIPTION' | translate }}</p>
+                  </div>
+                  <div class="cv-item cv-in" style="--d: 1">
+                    <div class="cv-item-head"><strong>{{ 'PROJECTS_SECTION.PROJECT_1.TITLE' | translate }}</strong></div>
+                    <p>{{ 'PROJECTS_SECTION.PROJECT_1.DESCRIPTION' | translate }}</p>
+                  </div>
+                  <div class="cv-item cv-in" style="--d: 2">
+                    <div class="cv-item-head"><strong>{{ 'PROJECTS_SECTION.PROJECT_2.TITLE' | translate }}</strong></div>
+                    <p>{{ 'PROJECTS_SECTION.PROJECT_2.DESCRIPTION' | translate }}</p>
+                  </div>
+                  <div class="cv-item cv-in" style="--d: 3">
+                    <div class="cv-item-head"><strong>{{ 'PROJECTS_SECTION.PROJECT_5.TITLE' | translate }}</strong></div>
+                    <p>{{ 'PROJECTS_SECTION.PROJECT_5.DESCRIPTION' | translate }}</p>
+                  </div>
+                } @else {
+                  <div class="cv-skel w-60"></div><div class="cv-skel"></div><div class="cv-skel w-70"></div><div class="cv-skel w-90"></div>
+                }
+              </section>
+            </div>
+
+            <div class="cv-col-side">
+              <section class="cv-sec" [class.writing]="isWriting(4)">
+                <h4>{{ 'CV.EDUCATION' | translate }}</h4>
+                @if (step() >= 4) {
+                  <div class="cv-item cv-in" style="--d: 0">
+                    <strong>{{ 'CV.EDU_DEGREE' | translate }}</strong>
+                    <span class="cv-muted">{{ 'CV.EDU_PERIOD' | translate }}</span>
+                    <span class="cv-muted">{{ 'CV.EDU_GRADE' | translate }}</span>
+                  </div>
+                  <div class="cv-item cv-in" style="--d: 1">
+                    <strong>{{ 'CV.HTUX' | translate }}</strong>
+                  </div>
+                } @else {
+                  <div class="cv-skel w-90"></div><div class="cv-skel w-60"></div>
+                }
+              </section>
+
+              <section class="cv-sec" [class.writing]="isWriting(5)">
+                <h4>{{ 'CV.SKILLS' | translate }}</h4>
+                @if (step() >= 5) {
+                  <div class="cv-chips">
+                    @for (s of skills; track s; let i = $index) {
+                      <span class="cv-chip" [style.--d]="i">{{ s }}</span>
+                    }
+                  </div>
+                  <h5 class="cv-in">{{ 'CV.SOFT_SKILLS' | translate }}</h5>
+                  <p class="cv-in cv-muted">{{ 'CV.SOFT_SKILLS_LIST' | translate }}</p>
+                } @else {
+                  <div class="cv-skel-chips"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+                }
+              </section>
+
+              <section class="cv-sec" [class.writing]="isWriting(6)">
+                <h4>{{ 'CV.CERTIFICATIONS' | translate }}</h4>
+                @if (step() >= 6) {
+                  <ul class="cv-in">
+                    <li>{{ 'CERTIFICATIONS_SECTION.CERT_1' | translate }}</li>
+                    <li>{{ 'CERTIFICATIONS_SECTION.CERT_2' | translate }}</li>
+                    <li>{{ 'CERTIFICATIONS_SECTION.HTUX_WALLET_TEXT' | translate }}</li>
+                    <li>{{ 'CERTIFICATIONS_SECTION.CERT_3' | translate }}</li>
+                  </ul>
+                  <h4 class="cv-in">{{ 'CV.ACTIVITIES' | translate }}</h4>
+                  <ul class="cv-in">
+                    <li>{{ 'EXPERIENCE.HTUx_AMBASSADOR' | translate }}</li>
+                    <li>{{ 'EXPERIENCE.BOOK_AUTHOR' | translate }}</li>
+                    <li>{{ 'EXPERIENCE.VOLUNTEER_WORK' | translate }}</li>
+                  </ul>
+                } @else {
+                  <div class="cv-skel"></div><div class="cv-skel w-80"></div><div class="cv-skel w-60"></div>
+                }
+              </section>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </div>
+}
