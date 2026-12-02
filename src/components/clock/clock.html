@@ -1,0 +1,73 @@
+<button
+  type="button"
+  class="clock-pill"
+  [class.open]="open()"
+  (click)="toggle()"
+  [attr.aria-expanded]="open()"
+  [attr.aria-label]="longDate()"
+>
+  <svg class="clock-icon" viewBox="0 0 24 24" aria-hidden="true">
+    <circle cx="12" cy="12" r="9" />
+    <path d="M12 7v5l3 2" />
+  </svg>
+  <span class="clock-time">
+    <bdi dir="ltr">{{ time().hm }}<span class="clock-colon">:</span><span class="clock-sec">
+      @for (s of [time().s]; track s) {
+        <span class="clock-sec-digit">{{ s }}</span>
+      }
+    </span></bdi>
+    <small>{{ time().period }}</small>
+  </span>
+  <span class="clock-sep" aria-hidden="true"></span>
+  <span class="clock-date">{{ shortDate() }}</span>
+</button>
+
+@if (open()) {
+  <div class="clock-pop" role="dialog" [attr.aria-label]="'CLOCK.YOUR_TIME' | translate">
+    <div class="clock-pop-head">
+      <span class="clock-pop-label">{{ 'CLOCK.YOUR_TIME' | translate }}</span>
+      <div class="clock-pop-time">
+        <bdi dir="ltr">{{ time().hm }}<span class="clock-pop-sec">:{{ time().s }}</span></bdi>
+        <small>{{ time().period }}</small>
+      </div>
+      <div class="clock-pop-date">{{ longDate() }}</div>
+      <div class="clock-pop-zone">🌐 {{ visitorZone }}</div>
+    </div>
+
+    @if (showOwnerTime) {
+      <div class="clock-owner">
+        <span>📍 {{ 'CLOCK.MY_TIME' | translate }}</span>
+        <strong>{{ ownerTime() }}</strong>
+      </div>
+    }
+
+    <div class="cal">
+      <div class="cal-head">
+        <button type="button" class="cal-nav" (click)="shiftMonth(-1)" [attr.aria-label]="'CLOCK.PREV' | translate">
+          <svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6" /></svg>
+        </button>
+        <span class="cal-month">{{ monthLabel() }}</span>
+        <button type="button" class="cal-nav" (click)="shiftMonth(1)" [attr.aria-label]="'CLOCK.NEXT' | translate">
+          <svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6" /></svg>
+        </button>
+      </div>
+
+      <div class="cal-grid">
+        @for (w of weekdays(); track $index) {
+          <span class="cal-wd">{{ w }}</span>
+        }
+        @for (c of cells(); track $index) {
+          @if (c) {
+            <span class="cal-day" [class.today]="c.today">{{ c.day }}</span>
+          } @else {
+            <span></span>
+          }
+        }
+      </div>
+
+      @if (!onCurrentMonth()) {
+        <button type="button" class="cal-today" (click)="goToday()">{{ 'CLOCK.TODAY' | translate }}</button>
+      }
+    </div>
+  </div>
+}

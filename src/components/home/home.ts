@@ -1,15 +1,18 @@
 import { Component, OnInit, OnDestroy, AfterViewInit, inject } from '@angular/core';
 import { TranslatePipe } from '../../Pipe/translate.pipe';
 import { CvBuilderService } from '../../services/cv-builder.service';
+import { TranslateService } from '../../services/translate.service';
+import { Clock } from '../clock/clock';
 
 @Component({
   selector: 'app-home',
-  imports: [TranslatePipe],
+  imports: [TranslatePipe, Clock],
   templateUrl: './home.html',
   styleUrl: './home.css',
 })
 export class Home implements OnInit, OnDestroy, AfterViewInit {
   private readonly cvBuilder = inject(CvBuilderService);
+  private readonly translate = inject(TranslateService);
 
   typedText = '';
   private phrases: string[] = [];
@@ -28,13 +31,8 @@ export class Home implements OnInit, OnDestroy, AfterViewInit {
   }
 
   ngOnInit() {
-    this.phrases = [
-      'Full-Stack Developer',
-      'Building a SaaS platform',
-      '.NET C# Angular',
-      'Web Developer',
-      'UI Designer'
-    ];
+    // Translation keys, read on every tick so the text follows the chosen language.
+    this.phrases = ['TYPED.P1', 'TYPED.P2', 'TYPED.P3', 'TYPED.P4', 'TYPED.P5'];
     this.typeEffect();
   }
 
@@ -55,7 +53,15 @@ export class Home implements OnInit, OnDestroy, AfterViewInit {
   }
 
   private typeEffect() {
-    const currentPhrase = this.phrases[this.phraseIndex];
+    const key = this.phrases[this.phraseIndex];
+    const currentPhrase = this.translate.translate(key);
+    if (currentPhrase === key) {
+      // Texts not loaded yet: try again shortly instead of typing the key.
+      this.timeoutId = setTimeout(() => this.typeEffect(), 150);
+      return;
+    }
+    // The language may have changed mid-word.
+    this.charIndex = Math.min(this.charIndex, currentPhrase.length);
 
     if (this.isDeleting) {
       this.typedText = currentPhrase.substring(0, this.charIndex - 1);

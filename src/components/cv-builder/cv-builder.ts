@@ -8,6 +8,7 @@ import {
   signal,
 } from '@angular/core';
 import { TranslatePipe } from '../../Pipe/translate.pipe';
+import { AI_TOOLS } from '../../data/profile';
 import { CvBuilderService } from '../../services/cv-builder.service';
 import { TranslateService } from '../../services/translate.service';
 
@@ -55,6 +56,8 @@ export class CvBuilder implements OnDestroy {
     'CV.STEP_SKILLS',
     'CV.STEP_FINAL',
   ];
+
+  protected readonly aiTools = AI_TOOLS;
 
   protected readonly skills = [
     'C#', '.NET Core', 'ASP.NET MVC', 'Web API', 'Angular', 'TypeScript', 'JavaScript',

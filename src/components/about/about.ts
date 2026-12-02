@@ -1,5 +1,6 @@
 import { Component, AfterViewInit } from '@angular/core';
 import { TranslatePipe } from '../../Pipe/translate.pipe';
+import { AI_TOOLS } from '../../data/profile';
 
 @Component({
   selector: 'app-about',
@@ -8,6 +9,8 @@ import { TranslatePipe } from '../../Pipe/translate.pipe';
   styleUrl: './about.css',
 })
 export class About implements AfterViewInit {
+  protected readonly aiTools = AI_TOOLS;
+
   ngAfterViewInit() {
     const observer = new IntersectionObserver((entries) => {
       entries.forEach(entry => {

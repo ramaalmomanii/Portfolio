@@ -14,9 +14,17 @@ interface Accent {
   styleUrls: ['./navbar.css'],
   host: {
     '(window:scroll)': 'onScroll()',
+    '(document:click)': 'onDocumentClick($event)',
+    '(document:keydown.escape)': 'showPalette = false',
   },
 })
 export class Navbar implements OnInit {
+  /** Closes the color menu when the click lands anywhere outside it. */
+  onDocumentClick(event: MouseEvent) {
+    const target = event.target as Element | null;
+    if (this.showPalette && !target?.closest('.palette-wrapper')) this.showPalette = false;
+  }
+
   lang = 'en';
   isDark = false;
   showPalette = false;
@@ -90,6 +98,7 @@ export class Navbar implements OnInit {
 
   setAccent(id: string) {
     this.selectedAccent = id;
+    this.showPalette = false;
     if (typeof document !== 'undefined') {
       document.documentElement.setAttribute('data-accent', id);
     }

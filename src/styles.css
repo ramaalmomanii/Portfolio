@@ -478,12 +478,10 @@ body.dark-mode .blob { opacity: 0.22; }
   color: var(--text-secondary, #777);
 }
 
+/* Sits under the stats in the normal flow, so it can never cover them. */
 .scroll-hint {
-  position: absolute;
-  bottom: 1.6rem;
-  left: 50%;
-  transform: translateX(-50%);
-  z-index: 1;
+  display: block;
+  margin-top: 1rem;
 }
 
 .scroll-hint .mouse {
@@ -867,6 +865,32 @@ html[dir="rtl"] .card-list li::before {
 
 .skill-tag:hover {
   transform: scale(1.05);
+}
+
+.ai-tools-label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--primary-dark);
+  margin: 0.4rem 0 0.5rem;
+}
+
+/* AI tools: outlined chips with a soft animated gradient, apart from the main skills. */
+.skill-tag.ai {
+  color: var(--primary-dark);
+  background:
+    linear-gradient(var(--bg-soft), var(--bg-soft)) padding-box,
+    linear-gradient(135deg, var(--primary), #f472b6, var(--primary-dark)) border-box;
+  border: 1.5px solid transparent;
+}
+
+.skill-tag.ai::before {
+  content: '✦ ';
+  color: var(--primary);
+}
+
+.cv-chip.ai {
+  background: #fff;
+  border-color: var(--primary);
 }
 
 .soft-skills-label {
@@ -1505,7 +1529,7 @@ body.dark-mode .social-icon {
 
   .home-container {
     border-radius: 20px;
-    padding-bottom: 5rem;
+    padding-top: 4rem;
   }
 
   .home-container h1 {

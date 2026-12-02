@@ -6,6 +6,8 @@
     <span class="hero-grid"></span>
   </div>
 
+  <app-clock />
+
   <div class="hero-content">
     <div class="profile-pic-wrapper reveal">
       <img src="/rama.webp" [attr.alt]="'RAMA_AL_MOMANI' | translate" class="profile-pic" />
@@ -38,9 +40,9 @@
       <div><strong>4</strong><span>{{ 'STATS.CERTIFICATES' | translate }}</span></div>
       <div><strong>1</strong><span>{{ 'STATS.BOOK' | translate }}</span></div>
     </div>
-  </div>
 
-  <a class="scroll-hint" href="#about" (click)="scrollToAbout($event)" [attr.aria-label]="'SCROLL' | translate">
-    <span class="mouse"><span class="wheel"></span></span>
-  </a>
+    <a class="scroll-hint" href="#about" (click)="scrollToAbout($event)" [attr.aria-label]="'SCROLL' | translate">
+      <span class="mouse"><span class="wheel"></span></span>
+    </a>
+  </div>
 </div>

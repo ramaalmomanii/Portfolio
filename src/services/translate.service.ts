@@ -1,8 +1,10 @@
-import { Injectable } from '@angular/core';
+import { Injectable, signal } from '@angular/core';
 
 @Injectable({ providedIn: 'root' })
 export class TranslateService {
   currentLang = 'en';
+  /** The active language once its texts are loaded; components can react to it. */
+  readonly lang = signal('en');
   private translations: Record<string, any> = {};
 
   async use(lang: string) {
@@ -16,6 +18,7 @@ export class TranslateService {
       }
     }
     this.currentLang = lang;
+    this.lang.set(lang);
     try { localStorage.setItem('lang', lang); } catch { }
 
     if (typeof document !== 'undefined') {

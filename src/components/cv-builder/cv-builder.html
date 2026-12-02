@@ -154,7 +154,8 @@
                     <span class="cv-muted">{{ 'CV.EDU_GRADE' | translate }}</span>
                   </div>
                   <div class="cv-item cv-in" style="--d: 1">
-                    <strong>{{ 'CV.HTUX' | translate }}</strong>
+                    <strong>{{ 'CV.TAWJIHI_TITLE' | translate }}</strong>
+                    <span class="cv-muted">{{ 'CV.TAWJIHI_DETAIL' | translate }}</span>
                   </div>
                 } @else {
                   <div class="cv-skel w-90"></div><div class="cv-skel w-60"></div>
@@ -167,6 +168,12 @@
                   <div class="cv-chips">
                     @for (s of skills; track s; let i = $index) {
                       <span class="cv-chip" [style.--d]="i">{{ s }}</span>
+                    }
+                  </div>
+                  <h5 class="cv-in">{{ 'CV.AI_TOOLS' | translate }}</h5>
+                  <div class="cv-chips">
+                    @for (tool of aiTools; track tool; let i = $index) {
+                      <span class="cv-chip ai" [style.--d]="skills.length + i">{{ tool }}</span>
                     }
                   </div>
                   <h5 class="cv-in">{{ 'CV.SOFT_SKILLS' | translate }}</h5>
@@ -188,6 +195,7 @@
                   <h4 class="cv-in">{{ 'CV.ACTIVITIES' | translate }}</h4>
                   <ul class="cv-in">
                     <li>{{ 'EXPERIENCE.HTUx_AMBASSADOR' | translate }}</li>
+                    <li>{{ 'EXPERIENCE.YU_REPRESENTATIVE' | translate }}</li>
                     <li>{{ 'EXPERIENCE.BOOK_AUTHOR' | translate }}</li>
                     <li>{{ 'EXPERIENCE.VOLUNTEER_WORK' | translate }}</li>
                   </ul>

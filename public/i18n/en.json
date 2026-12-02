@@ -5,7 +5,7 @@
   "EXPERIENCE_LINK": "Experience",
   "SKILLS": "Skills",
   "Education": "Education",
-  "POSITION": "Position",
+  "POSITION": "Positions & Roles",
   "VOLUNTEER": "Volunteer & Activities",
   "FOOTER": "All rights reserved",
   "VIEW_PROJECT": "View Project",
@@ -27,7 +27,8 @@
     "YU_REPRESENTATIVE": "Yarmouk University Representative & Organizer: Represented and organized the university's participation in the Career Expo 2025 Festival at HTU",
     "IEC_VOLUNTEER": "Independent Election Commission Volunteer (2024): Contributed to a door-to-door awareness campaign on voter participation, and assisted in guiding citizens at polling stations on election day",
     "HULT_PRIZE_AMBASSADOR": "Hult Prize Ambassador (2023): Promoted entrepreneurship through workshops and competition outreach at the university",
-    "BOOK_AUTHOR": "Author of One-to-Many (since 2022): Self-published an educational book covering ERDs and SQL concepts, available in local bookstores and used by university students"
+    "BOOK_AUTHOR": "Author of One-to-Many (since 2022): Self-published an educational book covering ERDs and SQL concepts, available in local bookstores and used by university students",
+    "TAWJIHI": "General Secondary Certificate (Tawjihi): Scientific stream, summer session 2021, average 82.25"
   },
   "WORK_EXPERIENCE": {
     "TITLE": "Work Experience",
@@ -36,7 +37,7 @@
     "ROLE": "Junior Software Engineer",
     "PERIOD": "March 2026 - Present",
     "BULLET_1": "Developing full-stack web applications using Angular and .NET (C#) across core projects: Prosal, ETA, Evias, and Assinatura.",
-    "BULLET_2": "Implementing Clean Architecture, MVC patterns, and RESTful APIs with SQL Server integration, participating in Agile feature development and code refactoring.",
+    "BULLET_2": "Implementing Clean Architecture, MVC patterns and RESTful APIs, working mainly with MongoDB alongside SQL Server, and taking part in Agile feature development and code refactoring.",
     "COMPANY_LINK": "https://dalil.tech/"
   },
   "DESCRIPTION_SECTION": {
@@ -106,7 +107,8 @@
   "SKILLS_SECTION": {
     "TITLE": "Skills",
     "TECHNICAL": "Technical Skills: C#, TypeScript, JavaScript, .NET Core, ASP.NET MVC, Web API, SQL Server, MongoDB, Angular, Bootstrap, HTML5, CSS3, Node.js, Clean Architecture, RESTful APIs, OOP, ERD Design, Git & GitHub, Visual Studio, Postman, Swagger",
-    "PERSONAL": "Personal Skills: Problem Solving, Teamwork, Communication, Adaptability, Continuous Learning"
+    "PERSONAL": "Personal Skills: Problem Solving, Teamwork, Communication, Adaptability, Continuous Learning",
+    "AI_TOOLS": "AI tools I use"
   },
   "CERTIFICATIONS_SECTION": {
     "TITLE": "Certifications",
@@ -172,6 +174,23 @@
     "DOWNLOAD_ORIGINAL": "Download original PDF",
     "REPLAY": "Build again",
     "SKIP": "Skip animation",
-    "CLOSE": "Close"
+    "CLOSE": "Close",
+    "AI_TOOLS": "AI tools",
+    "TAWJIHI_TITLE": "General Secondary Certificate (Tawjihi) — Scientific stream",
+    "TAWJIHI_DETAIL": "Summer session 2021 · Average 82.25"
+  },
+  "TYPED": {
+    "P1": "Full-Stack Developer",
+    "P2": "Building a SaaS platform",
+    "P3": ".NET C# Angular",
+    "P4": "MongoDB & SQL Server",
+    "P5": "UI Designer"
+  },
+  "CLOCK": {
+    "YOUR_TIME": "Your local time",
+    "MY_TIME": "My time in Jordan",
+    "TODAY": "Today",
+    "PREV": "Previous month",
+    "NEXT": "Next month"
   }
 }

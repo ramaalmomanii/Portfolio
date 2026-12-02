@@ -1,0 +1,325 @@
+/* ===== Glass clock & calendar (hero corner) ===== */
+app-clock {
+  position: absolute;
+  top: 1.2rem;
+  inset-inline-end: 1.2rem;
+  z-index: 5;
+  font-family: 'Poppins', sans-serif;
+}
+
+.clock-pill,
+.clock-pop {
+  --glass-bg: color-mix(in srgb, var(--card-bg) 55%, transparent);
+  --glass-border: color-mix(in srgb, #fff 65%, var(--primary) 20%);
+  background: var(--glass-bg);
+  -webkit-backdrop-filter: blur(16px) saturate(1.6);
+  backdrop-filter: blur(16px) saturate(1.6);
+  border: 1px solid var(--glass-border);
+  box-shadow:
+    0 10px 30px color-mix(in srgb, var(--primary) 18%, transparent),
+    inset 0 1px 0 rgba(255, 255, 255, 0.55);
+  color: var(--text-dark);
+}
+
+body.dark-mode .clock-pill,
+body.dark-mode .clock-pop {
+  --glass-bg: color-mix(in srgb, var(--card-bg) 55%, transparent);
+  --glass-border: rgba(255, 255, 255, 0.12);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+}
+
+.clock-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.45rem 0.95rem;
+  border-radius: 99px;
+  cursor: pointer;
+  font: inherit;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.clock-pill:hover,
+.clock-pill.open {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 34px color-mix(in srgb, var(--primary) 28%, transparent);
+}
+
+.clock-icon {
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: var(--primary);
+  stroke-width: 2;
+  stroke-linecap: round;
+}
+
+.clock-icon path {
+  transform-origin: 12px 12px;
+  animation: clock-hand 6s linear infinite;
+}
+
+.clock-time {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.3rem;
+  font-weight: 600;
+  font-size: 0.95rem;
+  font-variant-numeric: tabular-nums;
+  color: var(--primary-dark);
+}
+
+.clock-time small {
+  font-size: 0.68rem;
+  font-weight: 600;
+  opacity: 0.75;
+}
+
+.clock-colon {
+  animation: colon-dim 1s ease-in-out infinite;
+}
+
+.clock-time bdi {
+  display: inline-flex;
+  align-items: center;
+  line-height: 1.2;
+}
+
+.clock-sec {
+  display: inline-block;
+  overflow: hidden;
+  height: 1.2em;
+}
+
+.clock-sec-digit {
+  display: inline-block;
+  animation: sec-in 0.25s ease-out;
+}
+
+.clock-sep {
+  width: 1px;
+  height: 1.1rem;
+  background: color-mix(in srgb, var(--text-dark) 20%, transparent);
+}
+
+.clock-date {
+  font-size: 0.8rem;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+/* --- popover --- */
+.clock-pop {
+  position: absolute;
+  top: calc(100% + 0.6rem);
+  inset-inline-end: 0;
+  width: 290px;
+  max-width: calc(100vw - 2rem);
+  border-radius: 22px;
+  padding: 1.1rem;
+  animation: pop-in 0.3s cubic-bezier(0.2, 0.9, 0.3, 1.2);
+  transform-origin: top right;
+}
+
+html[dir='rtl'] .clock-pop {
+  transform-origin: top left;
+}
+
+.clock-pop-head {
+  text-align: center;
+  padding-bottom: 0.8rem;
+  border-bottom: 1px solid color-mix(in srgb, var(--text-dark) 10%, transparent);
+}
+
+.clock-pop-label {
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--primary);
+}
+
+.clock-pop-time {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.3rem;
+  font-weight: 700;
+  line-height: 1.15;
+  font-variant-numeric: tabular-nums;
+  background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.clock-pop-sec {
+  font-size: 1.3rem;
+}
+
+.clock-pop-time small {
+  font-family: 'Poppins', sans-serif;
+  font-size: 0.8rem;
+  margin-inline-start: 0.25rem;
+}
+
+.clock-pop-date {
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.clock-pop-zone {
+  font-size: 0.72rem;
+  opacity: 0.65;
+  margin-top: 0.15rem;
+}
+
+.clock-owner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 0.8rem;
+  padding: 0.5rem 0.8rem;
+  border-radius: 12px;
+  font-size: 0.8rem;
+  background: color-mix(in srgb, var(--primary) 10%, transparent);
+}
+
+.clock-owner strong {
+  color: var(--primary-dark);
+  font-variant-numeric: tabular-nums;
+}
+
+.cal {
+  margin-top: 0.8rem;
+}
+
+.cal-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+}
+
+.cal-month {
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.cal-nav {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+  background: color-mix(in srgb, var(--primary) 10%, transparent);
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.cal-nav:hover {
+  background: color-mix(in srgb, var(--primary) 22%, transparent);
+  transform: scale(1.08);
+}
+
+.cal-nav svg {
+  width: 16px;
+  height: 16px;
+  fill: none;
+  stroke: var(--primary-dark);
+  stroke-width: 2.4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+html[dir='rtl'] .cal-nav svg {
+  transform: scaleX(-1);
+}
+
+.cal-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 2px;
+  text-align: center;
+}
+
+.cal-wd {
+  font-size: 0.68rem;
+  font-weight: 600;
+  opacity: 0.55;
+  padding-bottom: 0.25rem;
+}
+
+.cal-day {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  font-size: 0.78rem;
+  font-variant-numeric: tabular-nums;
+  transition: background 0.2s ease;
+}
+
+.cal-day:hover {
+  background: color-mix(in srgb, var(--primary) 14%, transparent);
+}
+
+.cal-day.today {
+  color: #fff;
+  font-weight: 700;
+  background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+  box-shadow: 0 4px 12px color-mix(in srgb, var(--primary) 45%, transparent);
+}
+
+body.dark-mode .cal-day.today {
+  color: #111;
+}
+
+.cal-today {
+  display: block;
+  margin: 0.6rem auto 0;
+  padding: 0.3rem 1rem;
+  border-radius: 99px;
+  border: 1px solid var(--primary);
+  background: transparent;
+  color: var(--primary-dark);
+  font: 600 0.75rem 'Poppins', sans-serif;
+  cursor: pointer;
+}
+
+/* A small nudge only: the digit stays readable for the whole second. */
+@keyframes sec-in {
+  from { transform: translateY(-30%); opacity: 0.55; }
+  to { transform: none; opacity: 1; }
+}
+
+/* The colon dims instead of vanishing, so the time never looks cut off. */
+@keyframes colon-dim {
+  50% { opacity: 0.35; }
+}
+
+@keyframes pop-in {
+  from { opacity: 0; transform: translateY(-8px) scale(0.95); }
+  to { opacity: 1; transform: none; }
+}
+
+@keyframes clock-hand {
+  to { transform: rotate(360deg); }
+}
+
+@media (max-width: 600px) {
+  app-clock {
+    top: 0.8rem;
+    inset-inline-end: 0.8rem;
+  }
+
+  .clock-pill {
+    padding: 0.35rem 0.75rem;
+    gap: 0.45rem;
+  }
+
+  .clock-sep,
+  .clock-date {
+    display: none;
+  }
+}

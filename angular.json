@@ -26,7 +26,8 @@
             ],
             "styles": [
               "src/styles.css",
-              "src/cv-builder.css"
+              "src/cv-builder.css",
+              "src/clock.css"
             ]
           },
           "configurations": {
