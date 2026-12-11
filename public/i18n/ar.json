@@ -87,17 +87,17 @@
       "ROLE": "الدور: مطورة متكاملة (Full-Stack)",
       "LINK": "https://github.com/ramaalmomanii/API"
     },
-    "FEATURED": "مشروع مميز · قيد التطوير",
+    "FEATURED": "مشروع مميز · متاح الآن",
     "PROJECT_6": {
-      "TITLE": "CRMA — منصة SaaS لمواقع شركات الهندسة والعمارة",
+      "TITLE": "عمارتي (Amaratii) — منصة SaaS لمواقع شركات الهندسة والعمارة",
       "DESCRIPTION": "منصة SaaS متعددة الشركات تمنح كل شركة هندسية أو معمارية موقعًا خاصًا ثنائي اللغة (عربي / إنجليزي) على عنوانها الخاص، مع لوحة تحكم لإدارة المشاريع والخدمات والطلبات والهوية البصرية، إضافة إلى الاشتراكات والدفع اليدوي ولوحة Super Admin لإدارة المنصة.",
-      "STATUS": "قيد التطوير — الإطلاق قريبًا",
+      "STATUS": "متاح الآن — amaratii.app",
       "ROLE": "الدور: مطورة متكاملة — تصميم المعمارية والواجهة الخلفية والواجهة الأمامية وقاعدة البيانات",
       "FEATURE_1": "قاعدة بيانات وملفات ونطاق فرعي مستقل لكل شركة",
       "FEATURE_2": "خطط واشتراكات مع الدفع عبر CliQ أو التحويل البنكي",
       "FEATURE_3": "موقع عام قابل للتخصيص بالكامل: الشعار والألوان والمحتوى وفيديوهات المشاريع",
       "FEATURE_4": "لوحة Super Admin: الشركات وقوالب البريد والإشعارات الفورية وسجل النشاط",
-      "LINK": ""
+      "LINK": "https://amaratii.app"
     }
   },
   "ABOUT_SECTION": {
@@ -131,7 +131,7 @@
     "LINKEDIN": "https://www.linkedin.com/in/rama-al-momani-576102229",
     "GITHUB": "https://github.com/ramaalmomanii?tab=repositories",
     "FACEBOOK": "https://www.facebook.com/share/1DQn4WypQf/",
-    "YOUTUBE": "https://youtube.com/@rama.almomani"
+    "YOUTUBE": "https://www.youtube.com/@rama.almomani"
   },
   "BUILD_CV": "أنشئ سيرتي الذاتية مباشرة",
   "COMING_SOON": "الرابط قريبًا",
@@ -169,7 +169,6 @@
     "EDU_PERIOD": "أيلول 2021 – تموز 2025",
     "EDU_GRADE": "التقدير: جيد جدًا (معدل 82.2)",
     "HTUX": "مسار تطوير الويب المتكامل (Full Stack) — HTUx (كانون الأول 2024)",
-    "IN_DEV": "قيد التطوير",
     "PRINT": "حفظ كـ PDF",
     "DOWNLOAD_ORIGINAL": "تحميل النسخة الأصلية PDF",
     "REPLAY": "أعد الإنشاء",
@@ -177,7 +176,8 @@
     "CLOSE": "إغلاق",
     "AI_TOOLS": "أدوات الذكاء الاصطناعي",
     "TAWJIHI_TITLE": "شهادة الدراسة الثانوية العامة (التوجيهي) — الفرع العلمي",
-    "TAWJIHI_DETAIL": "الدورة الصيفية 2021 · المعدل 82.25"
+    "TAWJIHI_DETAIL": "الدورة الصيفية 2021 · المعدل 82.25",
+    "LIVE": "متاح الآن"
   },
   "TYPED": {
     "P1": "مطورة متكاملة (Full-Stack)",

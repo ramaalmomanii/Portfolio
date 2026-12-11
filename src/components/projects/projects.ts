@@ -9,7 +9,7 @@ import { TranslatePipe } from '../../Pipe/translate.pipe';
 })
 export class Projects implements AfterViewInit {
   protected readonly crmaTech = [
-    '.NET 10', 'ASP.NET Core Web API', 'Angular 20 (SSR)', 'PrimeNG', 'MongoDB',
+    '.NET 10', 'ASP.NET Core Web API', 'Angular 21 (SSR)', 'PrimeNG 21', 'MongoDB',
     'JWT', 'Clean Architecture', 'xUnit',
   ];
 

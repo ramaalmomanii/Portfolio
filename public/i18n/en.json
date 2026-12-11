@@ -87,17 +87,17 @@
       "ROLE": "Role: Full-stack developer",
       "LINK": "https://github.com/ramaalmomanii/API"
     },
-    "FEATURED": "Featured · In development",
+    "FEATURED": "Featured · Live now",
     "PROJECT_6": {
-      "TITLE": "CRMA — SaaS Platform for Engineering & Architecture Firms",
+      "TITLE": "Amaratii — SaaS Platform for Engineering & Architecture Firms",
       "DESCRIPTION": "A multi-tenant SaaS platform that gives every engineering or architecture firm its own bilingual (Arabic / English) website on its own address, with an admin panel to manage projects, services, inquiries and branding — plus subscriptions, manual payments and a Super Admin console.",
-      "STATUS": "In development — launching soon",
+      "STATUS": "Live — amaratii.app",
       "ROLE": "Role: Full-stack developer — architecture, backend, frontend and database",
       "FEATURE_1": "Separate database, files and sub-domain for every company",
       "FEATURE_2": "Plans and subscriptions with CliQ / bank transfer payments",
       "FEATURE_3": "White-label public site: logo, colors, content and project videos",
       "FEATURE_4": "Super Admin console: companies, email templates, live notifications and activity log",
-      "LINK": ""
+      "LINK": "https://amaratii.app"
     }
   },
   "ABOUT_SECTION": {
@@ -131,7 +131,7 @@
     "LINKEDIN": "https://www.linkedin.com/in/rama-al-momani-576102229",
     "GITHUB": "https://github.com/ramaalmomanii?tab=repositories",
     "FACEBOOK": "https://www.facebook.com/share/1DQn4WypQf/",
-    "YOUTUBE": "https://youtube.com/@rama.almomani"
+    "YOUTUBE": "https://www.youtube.com/@rama.almomani"
   },
   "BUILD_CV": "Build my CV live",
   "COMING_SOON": "Live link coming soon",
@@ -169,7 +169,6 @@
     "EDU_PERIOD": "Sep 2021 – Jul 2025",
     "EDU_GRADE": "Grade: Very Good (GPA 82.2)",
     "HTUX": "Full Stack Web Development track — HTUx (Dec 2024)",
-    "IN_DEV": "In development",
     "PRINT": "Save as PDF",
     "DOWNLOAD_ORIGINAL": "Download original PDF",
     "REPLAY": "Build again",
@@ -177,7 +176,8 @@
     "CLOSE": "Close",
     "AI_TOOLS": "AI tools",
     "TAWJIHI_TITLE": "General Secondary Certificate (Tawjihi) — Scientific stream",
-    "TAWJIHI_DETAIL": "Summer session 2021 · Average 82.25"
+    "TAWJIHI_DETAIL": "Summer session 2021 · Average 82.25",
+    "LIVE": "Live"
   },
   "TYPED": {
     "P1": "Full-Stack Developer",
